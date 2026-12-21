@@ -1,0 +1,15 @@
+{
+  "wrapper": "v0.3.22",
+  "core": {
+    "name": "mihomo",
+    "version": "v1.19.35"
+  },
+  "bridgeABI": 4,
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "aar": "libmihomo-android-v0.3.22.aar",
+  "sha256": "f283d6e79a329a53e65f3cfafe78df6cf52129e0e366689b8a194e18ed2f627c"
+}
