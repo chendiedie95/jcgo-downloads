@@ -12,4 +12,4 @@ JCGo Windows 版（JCGO.exe）下载文件，由 Vercel 托管，作为 Cloudfla
 - jcgo-tailscale.exe / jcgo-tailscale-noupx.exe：与新名内容相同
 - 每个 exe 旁的 `.sha256` 文件为对应校验值
 
-安卓版不在本站托管：JCGO.apk 30,655,884 字节（29.2 MB），SHA-256 `31d57f20608802ae01325f8383f6893dae6df0d34bb6b89d2f489a12724f60e5`，MD5 `da0bb01f8aaf8a0d83258ce55e44e20c`，从 GitHub 发布页下载：https://github.com/chendiedie95/jc-clash/releases/download/v2.5.0/JCGO.apk（29.2 MB 超过 Pages 单文件 25 MB 上限）。
+安卓版：JCGO.apk 24,778,028 字节（23.6 MB），SHA-256 `8a09ab9dd297308ab1c150ea262d7dea25e445bcd25545d7038c2b0e956a30b7`，MD5 `40ee7e6d4b4aeae87adf0ecaac40292d`，软件页直接下载：https://jccio.com/software/JCGO.apk（已压到 25 MB 以下；GitHub 发布页也有）。
