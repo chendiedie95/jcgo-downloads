@@ -2,15 +2,15 @@
 
 JCGo Windows 版（JCGO.exe）下载文件，由 Vercel 托管，作为 Cloudflare Pages 单文件 25MiB 上限之外的中转渠道。
 
-当前版本：v2.8.0（2027-01-02）
+当前版本：v3.0（2027-01-02）
 
-- JCGO.exe：24,010,752 字节，SHA-256 `9dd5d23b5be670f89332b68f6f665698b09c8f4f96ce9a9ee789e58862865a2a`
-- JCGO-noupx.exe：38,740,992 字节，SHA-256 `ddf88d46b32826c17e942c8f130ccc012ec136722d9a540983f5007bca471ce0`
+- JCGO.exe：24,055,808 字节，SHA-256 `15cbc4bfe7cbc321dabfa500f27c260ec20a226adde1097df79ce55207e0eba3`
+- JCGO-noupx.exe：38,905,344 字节，SHA-256 `be1a00601244fe023f9bcd08fd445d728c6863dd5ea0b6645ba01e0ac5009c85`
 - JCGO-tailscale.exe：6,680,064 字节，代码未改动（沿用 v2.3.7），本版 UPX 压得更小，SHA-256 `15daf316e8d055e1d80bfb9434884502268d7ebe7914f90734691e6a312dc14f`，MD5 `e78aa932a656c6117f640167921ce317`（仍是 v2.6.0，v2.7.0 暂未编）
 - JCGO-tailscale-noupx.exe：22,918,656 字节，SHA-256 `1b2230d5ee32f93c35c1ca26cd8048ee7928f535f9f9359273e9257d11ae5301`（仍是 v2.6.0，v2.7.0 暂未编）
 - 每个 exe 旁的 `.sha256` 文件为对应校验值
 
-安卓版：JCGO.apk 24,878,294 字节（23.7 MB），SHA-256 `69b35785e3a5368a6cfeb7ebc08fc06a7b5053495f03df9b1cfa844ea296c4ae`，MD5 `81923fc78b1350ffe8c9fde1fb351c8e`，软件页直接下载：https://jccio.com/software/JCGO.apk（已压到 25 MB 以下；GitHub 发布页也有）。
+安卓版：JCGO.apk 26,037,856 字节（24.8 MB），SHA-256 `d9f229d5e1b06074a611207b36216713e17f26553cf28fbdc40243d910279db7`，MD5 `c89525639fb494599d5b01c698b6fd67`，软件页直接下载：https://jccio.com/software/JCGO.apk（已压到 25 MB 以下；GitHub 发布页也有）。
 
 更多平台（v2.7.4，测试版；Linux/macOS 无托盘、无系统代理、无提权、无自启；macOS 未签名、无图标；Windows ARM64 仅未压缩版、TUN 不可用；除 Linux amd64 外只做过结构检查、没在真机上跑过）：
 
